@@ -1,0 +1,5 @@
+/build/
+/.idea/
+/.vscode/
+.codex/
+compile_commands.json

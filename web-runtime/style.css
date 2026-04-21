@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+  background: radial-gradient(circle at 20% 20%, #1c2140, #090b14 70%);
+  color: #d8def5;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(143, 168, 255, 0.25);
+}
+
+h1 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+#status {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+main {
+  padding: 12px;
+}
+
+#stage {
+  width: min(100%, 1400px);
+  max-height: calc(100vh - 80px);
+  border-radius: 12px;
+  border: 1px solid rgba(143, 168, 255, 0.3);
+  background: #0d1020;
+  display: block;
+}
