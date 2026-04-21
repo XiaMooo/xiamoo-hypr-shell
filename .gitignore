@@ -2,4 +2,5 @@
 /.idea/
 /.vscode/
 .codex/
+/web-runtime/snapshot.json
 compile_commands.json
